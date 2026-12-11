@@ -2,7 +2,7 @@
 1. Add animation for the load of the pages Except Home page.
 
 *Home Page Plans
-1. fix all of the Kingdom Hearts game images maybe.
+1. fix all of the Kingdom Hearts game images (maybe).
 
 
 *Shops Plans
@@ -37,3 +37,24 @@
 *kh4 Plans 
 1. Change Trajectory of the CSS files.
 2. 
+
+
+* Iframe Manipulation *
+
+let player;
+
+function onYouTubeIframeAPIReady(){
+  player = new YT.Player(`ytPlayer`);
+}
+
+
+
+function seekTo(seconds){
+  if(!player || !player.seekTo) return;
+  player.seekTo(seconds, true);
+  player.playVideo();
+}
+
+<script src="https://www.youtube.com/iframe_api"></script>
+
+* Iframe Manipulation *
