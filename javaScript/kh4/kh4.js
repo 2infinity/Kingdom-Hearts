@@ -3,6 +3,7 @@ const bar1 = document.getElementById("bar1");
 const bar2 = document.getElementById("bar2");
 const menuIcon2 = document.getElementById("menu-icon2");
 const menu = document.getElementById("menu")
+const Icons = document.querySelectorAll(".Icons");
 
 
 //audio\\
@@ -10,6 +11,15 @@ const getItem = document.getElementById("getItem");
 const selectItems = document.getElementById("selectItems");
 const cursorMove = document.getElementById("cursorMove");
 
+Icons.forEach(e=>{
+  e.addEventListener("mouseenter", ()=>{
+    cursorMove.currentTime = 0.15;
+    cursorMove.play();
+  });
+  e.addEventListener("click", ()=>{
+    selectItems.play();
+  })
+});
 
 menuBtn.addEventListener("mouseenter", () =>{
   cursorMove.currentTime = 0.15;

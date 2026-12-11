@@ -1,12 +1,12 @@
 *Site Plans
-1. Add animation for the load of the pages Except Home page.
+1. Add animation for the load of the pages Except Home page. (Maybe)
 
 *Home Page Plans
 1. fix all of the Kingdom Hearts game images (maybe).
 
 
 *Shops Plans
-1. Sound Effects 
+
 
 
 
