@@ -22,6 +22,9 @@ Icon.forEach(e=>{
     cursorMove.currentTime = 0.15;
     cursorMove.play();
   });
+  e.addEventListener("click", ()=>{
+    selectItems.play();
+  })
 });
 
 
