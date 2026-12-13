@@ -58,4 +58,48 @@ const worlds = document.getElementById("worldOption");
 const story = document.getElementById("storyOption");
 const unions = document.getElementById("unionOption"); 
 
+// Variables for the xBtn
+const xBtns = document.querySelectorAll(`.xBtn`);
 
+const storyXbtn = document.getElementById("storyXbtn");
+const unionXbtn = document.getElementById("unionXbtn");
+const worldXbtn = document.getElementById("worldXbtn");
+
+// Variables for menuBtns
+const storyBtn = document.getElementById("storyBtn");
+const worldBtn = document.getElementById("worldsBtn");
+const unionBtn = document.getElementById("unionBtn");
+
+
+
+// Story Section
+function storyDisplayX(){
+  story.style.display = "none";
+}
+
+function storyDisplay(){
+  story.style.display = "block";
+}
+
+function worldDisplayX(){
+  worlds.style.display = "none";
+}
+function worldDisplay(){
+  worlds.style.display = "block";
+}
+
+function unionDisplayX(){
+  unions.style.display = "none";
+}
+function unionDisplay(){
+  unions.style.display = "block";
+}
+
+
+//EventListeners for the displays
+storyBtn.addEventListener("click", storyDisplay);
+storyXbtn.addEventListener("click", storyDisplayX);
+unionXbtn.addEventListener("click", unionDisplayX);
+unionBtn.addEventListener("click", unionDisplay);
+worldBtn.addEventListener("click", worldDisplay);
+worldXbtn.addEventListener("click", worldDisplayX);
