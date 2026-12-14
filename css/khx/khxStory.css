@@ -152,9 +152,7 @@ transform: scale(1);
 opacity: 1;
 }
 
-a:active{
-    color: white;
-}
+
 
 
 #mickey{
@@ -171,4 +169,26 @@ a:active{
   height: 25px;
 }
 
-/*Main part all needs to be exported for the menu*/
+/*Main part all needs to be exported for the menu^^^^^^^^^^^^^^^^^^^^*/
+
+
+
+#videoContainer{
+    display: flex;
+    flex-direction: row;
+}
+.vidsContainer{
+    margin: 5px;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.vids{
+    border-radius: 25px;
+    width: 450px;
+    height: 250px;
+    transition: all 0.25s linear;
+}
+.vids:hover{
+    transform: scale(1.1);
+    border: solid white 5px;
+}

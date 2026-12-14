@@ -2,6 +2,13 @@
   #menu-icon2:hover {
     transform: none;
   }
+  #videoContainer{
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .vids{
+    border: none;
+  }
   
 }
 
@@ -24,4 +31,8 @@
   #kingdomKeyContainer{
     transform: translateY(-50px);
   }
+  .vids{
+    border: none;
+  }
 }
+
