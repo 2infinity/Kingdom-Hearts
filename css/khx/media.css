@@ -6,6 +6,13 @@
     display: grid;
     grid-template-columns: 1fr;
   }
+  .vids{
+    border: none;
+  }
+  .vids{
+    width: 350px;
+    height: 175px;
+  }
   
 }
 
@@ -27,13 +34,6 @@
   }
   #kingdomKeyContainer{
     transform: translateY(-50px);
-  }
-  .vids{
-    border: none;
-  }
-  .vids{
-    width: 340px;
-    height: 170px;
   }
 }
 
