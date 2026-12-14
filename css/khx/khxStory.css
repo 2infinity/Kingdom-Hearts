@@ -190,5 +190,5 @@ opacity: 1;
 }
 .vids:hover{
     transform: scale(1.1);
-    border: solid white 5px;
+    box-shadow: 2px 2px 30px 30px;
 }
