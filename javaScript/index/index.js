@@ -313,3 +313,21 @@ function scrollUp(){
 }
 
 mickeyPoint.addEventListener("click", scrollUp);
+
+
+const khmla = document.getElementById("khmla");
+const khml = document.getElementById("khml");
+const mice = ["mouseleave", "mousemove", "mouseout"];
+
+khmla.addEventListener("mouseover", ()=>{
+  khml.src = "";
+  khml.src = "images/all-games/game-icons/khmlCancelled.png";
+});
+ 
+khmla.addEventListener("mouseleave", ()=>{
+  khml.src = "";
+  khml.src = "images/all-games/game-icons/khml.png";
+});
+
+
+
