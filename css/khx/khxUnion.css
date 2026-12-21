@@ -176,6 +176,9 @@ opacity: 1;
 #foretellersContainer{
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
+  margin: 0;
+  justify-content: center;
 }
 
 .unions{
