@@ -168,3 +168,20 @@ opacity: 1;
   width: 20px;
   height: 25px;
 }
+
+.foretellers{
+  width: 150px;
+  height: 150px;
+}
+#foretellersContainer{
+  display: flex;
+  flex-direction: row;
+}
+
+.unions{
+  cursor: pointer;
+  transition: all 0.25s linear;
+}
+.unions:hover{
+  transform: scale(1.1);
+}
