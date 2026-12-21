@@ -17,7 +17,32 @@
     width: 275px;
     height: 200px;
   }
+  #foretellersContainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
   
+}
+
+@media(max-width: 655px){
+  #foretellersContainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media(max-width: 500px){
+  #foretellersContainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media(max-width: 380px){
+  #foretellersContainer{
+    display: grid;
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-height: 400px){
