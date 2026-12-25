@@ -26,7 +26,6 @@
 5.*Unions & Union Leaders*
 6.Quiz For Unions.
 7.Dandelions
-8.Sound Effects.
 
 *Khml Plans
 1.Trailer
@@ -65,3 +64,8 @@ function seekTo(seconds){
 <script src="https://www.youtube.com/iframe_api"></script>
 
 * Iframe Manipulation *
+
+
+
+Image Link For Later
+MOM = https://kh.wiki.gallery/images/d/da/Master_of_Masters_KHXBC.png

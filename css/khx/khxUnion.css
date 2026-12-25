@@ -171,7 +171,11 @@ opacity: 1;
 
 .foretellers{
   width: 150px;
-  height: 150px;
+  height: 300px;
+}
+.foretellers2{
+  width: 225px;
+  height: 300px;
 }
 #foretellersContainer{
   display: flex;
@@ -187,4 +191,29 @@ opacity: 1;
 }
 .unions:hover{
   transform: scale(1.1);
+}
+
+.momsImage{
+  width: 150px;
+  height: 300px;
+}
+#momsContainer{
+  display: flex;
+  flex-direction:row;
+  flex-wrap: wrap;
+  margin: 0;
+  justify-content: center;
+}
+
+#moms{
+  transition: all 0.25s linear;
+  cursor: pointer;
+}
+#moms:hover{
+  transform: scale(1.1);
+}
+
+#mastersTitle{
+  font-weight: bolder;
+  font-size: 50px;
 }

@@ -46,3 +46,27 @@ document.addEventListener("click", (e) => {
   }
 });
 
+//Import above^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+const foretellers = document.querySelectorAll(".foretellers");
+const foretellers2 = document.querySelectorAll(".foretellers2");
+const moms = document.getElementById("moms");
+
+foretellers.forEach(e=>{
+  e.addEventListener("mouseover",()=>{
+    cursorMove.currentTime = 0.15;
+    cursorMove.play();
+  });
+});
+
+foretellers2.forEach(e=>{
+  e.addEventListener("mouseover",()=>{
+    cursorMove.currentTime = 0.15;
+    cursorMove.play();
+  });
+});
+
+moms.addEventListener("mouseover", ()=>{
+  cursorMove.currentTime = 0.15;
+  cursorMove.play();
+});
