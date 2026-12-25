@@ -319,15 +319,32 @@ const khmla = document.getElementById("khmla");
 const khml = document.getElementById("khml");
 const mice = ["mouseleave", "mousemove", "mouseout"];
 
-khmla.addEventListener("mouseover", ()=>{
-  khml.src = "";
-  khml.src = "images/all-games/game-icons/khmlCancelled.png";
-});
+
+
+
+function webView(){
+  if(window.innerWidth>=800){
+    khmla.addEventListener("mouseover", ()=>{
+      khml.src = "";
+      khml.src = "images/all-games/game-icons/khmlCancelled.png";
+    });
  
-khmla.addEventListener("mouseleave", ()=>{
-  khml.src = "";
-  khml.src = "images/all-games/game-icons/khml.png";
-});
+    khmla.addEventListener("mouseleave", ()=>{
+      khml.src = "";
+      khml.src = "images/all-games/game-icons/khml.png";
+    });
+  }
+  else{
+    khmla.addEventListener("mouseover", ()=>{
+      khml.src = "";
+      khml.src = "images/all-games/game-icons/khml.png";
+    });
+ 
+    khmla.addEventListener("mouseleave", ()=>{
+      khml.src = "";
+      khml.src = "images/all-games/game-icons/khmlCancelled.png";
+    });
+  }
+}
 
-
-
+webView();

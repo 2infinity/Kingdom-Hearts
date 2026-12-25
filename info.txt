@@ -1,5 +1,6 @@
 *Site Plans
 1. Add a disclaimer pop up for everypage.
+2. Add a Congrats for youtubers lux pop up or special days.
 
 *Home Page Plans
 1. Fix all of the Kingdom Hearts game images (maybe).
