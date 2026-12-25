@@ -339,11 +339,6 @@ function webView(){
       khml.src = "";
       khml.src = "images/all-games/game-icons/khml.png";
     });
- 
-    khmla.addEventListener("mouseleave", ()=>{
-      khml.src = "";
-      khml.src = "images/all-games/game-icons/khmlCancelled.png";
-    });
   }
 }
 

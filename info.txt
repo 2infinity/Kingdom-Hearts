@@ -1,6 +1,5 @@
 *Site Plans
 1. Add a disclaimer pop up for everypage.
-2. Add a Congrats for youtubers lux pop up or special days.
 
 *Home Page Plans
 1. Fix all of the Kingdom Hearts game images (maybe).
@@ -8,6 +7,7 @@
 3. Have 2 seperate orders for the games. 
 - Order they came out 
 - Order in chronocalogical order. (Done)
+4. Add a Congrats for youtubers lux pop up or special days.
 
 *Shops Plans
 1. Paid Links (Need Permission)
